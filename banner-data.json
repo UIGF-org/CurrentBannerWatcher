@@ -1,4 +1,232 @@
 {
+  "21888": {
+    "UpOrangeList": [
+      10000114
+    ],
+    "UpPurpleList": [
+      10000115,
+      10000072,
+      10000080
+    ],
+    "UIGF_pool_type": 301,
+    "start_time": "2026/10/13 18:00",
+    "end_time": "2026/11/03 14:59",
+    "version_number": "7.1",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "虚星临渡",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/92220da84f2e0fbeb5b6ddfd09b22336_6625910379513968240_transformed.jpg"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Void Star's Advent",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/8668a2e84580c1426c290a447320bcd9_5708783295049261864_transformed.jpg"
+    },
+    "zh-tw": {
+      "banner_name": "虛星臨渡",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/0d6b9f1e90ace5ee4b4c9fad0f9561e5_3076306405462935419_transformed.jpg"
+    },
+    "ja": {
+      "banner_name": "虚星の来臨",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/df39abf6c677f2bbff728cde18190afc_8589278252284798641_transformed.jpg"
+    },
+    "ko": {
+      "banner_name": "도래한 허계의 별",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/8c6214be21f0fa3bfd58e4feec046687_8153902575065302404_transformed.jpg"
+    },
+    "es": {
+      "banner_name": "Advenimiento vacuoastral",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/c031268de47a85e0c4fcd3cf39231e7b_5836854207582601753_transformed.jpg"
+    },
+    "fr": {
+      "banner_name": "Avènement de l'étoile du néant",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/fa31bd1aaab310338a4abaddb392f48b_5041046105199389845_transformed.jpg"
+    },
+    "ru": {
+      "banner_name": "Пришествие Звезды пустоты",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/e669f3fadb3a4f9b8c85cc1db0bb193e_8039218037432449807_transformed.jpg"
+    },
+    "th": {
+      "banner_name": "ดาราลวงข้ามห้วงกาล",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/a6b014776c826ce0957f37d31a4623bb_7268150922711917246_transformed.jpg"
+    },
+    "vi": {
+      "banner_name": "Ánh Sao Ngang Qua",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/ea4b66a3db3ed6706309af10d7748baa_3594128450538237899_transformed.jpg"
+    },
+    "de": {
+      "banner_name": "Ankunft des Sterns der Leere",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/2aed7eb3f55a4f061ec5040cef5c8877_4384691326104884306_transformed.jpg"
+    },
+    "id": {
+      "banner_name": "Hadirnya Bintang Kehampaan",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/1084fec62f8a773c681111095bd3908c_3281149723846857081_transformed.jpg"
+    },
+    "pt": {
+      "banner_name": "Estrela Vazia Passageira",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/dc08e639ffa0d14c72c5d88630c97c75_2747077292240820517_transformed.jpg"
+    },
+    "tr": {
+      "banner_name": "Boşluk Yıldızının Doğuşu",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/3792da517b152be99c70107200e27695_6297343909473425290_transformed.jpg"
+    },
+    "it": {
+      "banner_name": "Avvento dell'Astro del Vuoto",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/9a3e5f1a00d18f4bf3e3b3e3d5bc444a_63037580527853968_transformed.jpg"
+    }
+  },
+  "21889": {
+    "UpOrangeList": [
+      10000112
+    ],
+    "UpPurpleList": [
+      10000115,
+      10000072,
+      10000080
+    ],
+    "UIGF_pool_type": 400,
+    "start_time": "2026/10/13 18:00",
+    "end_time": "2026/11/03 14:59",
+    "version_number": "7.1",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "莓色香颂",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/e19bead93ab29bcf630303ba0b444cab_1986922250942047135_transformed.jpg"
+    },
+    "en-us": {
+      "banner_name": "Event Wish La Chanson Cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/e77eb5aab52127e55989bb8162d671d8_5676769242945454268_transformed.jpg"
+    },
+    "zh-tw": {
+      "banner_name": "莓色香頌",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/80f6fd19bf5441ed063acb3eeb998150_2048518643346939401_transformed.jpg"
+    },
+    "ja": {
+      "banner_name": "苺色のシャンソン",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/1d57702a59c6d7b748acc3de58ffe50b_5208444808555008516_transformed.jpg"
+    },
+    "ko": {
+      "banner_name": "베리 샹송",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/6369c2674ed42ae162bdb385cb3a303c_6848513679021559864_transformed.jpg"
+    },
+    "es": {
+      "banner_name": "Chanson de las bayas",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/1abe016f61890f6aa41c21dfdc6fdde0_5810131622704325701_transformed.jpg"
+    },
+    "fr": {
+      "banner_name": "La chanson cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/940f8ab8b595e8067b75519714f3c85d_1460152756030655863_transformed.jpg"
+    },
+    "ru": {
+      "banner_name": "Ла шансон сериз",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/b46f1f9b6f1ba06a279489e3d9dc618f_31775732037895570_transformed.jpg"
+    },
+    "th": {
+      "banner_name": "เพลงสดุดีสีเชอร์รี",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/f046dcd4b4aa54e4e2355c5e04eb4073_7590262453631848986_transformed.jpg"
+    },
+    "vi": {
+      "banner_name": "La Chanson Cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/242fb37978f4e2506227070c94108db8_5910941232893822533_transformed.jpg"
+    },
+    "de": {
+      "banner_name": "La Chanson Cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/ce878d6ff3c83b655e7f130236f88c46_5360414070314637443_transformed.jpg"
+    },
+    "id": {
+      "banner_name": "La Chanson Cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/b9f687351af86398c5c28f85849facc4_1332311020935554279_transformed.jpg"
+    },
+    "pt": {
+      "banner_name": "Canção do Morango",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/c6f222ecc7bcfd97c836440568302176_2928915227480986290_transformed.jpg"
+    },
+    "tr": {
+      "banner_name": "Kirazların Melodisi",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/42c1dad6499c9c7afd3258e8d3a5c65b_7617489322862772592_transformed.jpg"
+    },
+    "it": {
+      "banner_name": "La chanson cerise",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/c1302690120ce181d9d7d8d78bc8d9ae_6782507842341222595_transformed.jpg"
+    }
+  },
+  "21890": {
+    "UpOrangeList": [
+      11517,
+      13514
+    ],
+    "UpPurpleList": [
+      11430,
+      12403,
+      13407,
+      14402,
+      15403
+    ],
+    "UIGF_pool_type": 302,
+    "start_time": "2026/10/13 18:00",
+    "end_time": "2026/11/03 14:59",
+    "version_number": "7.1",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "神铸赋形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/c4c3993da57d8a5aadd361f5258b6c81_7399065482636503040_transformed.jpg"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Epitome Invocation",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/ccc187c09296b4a1990c8cf98dcadb46_5421147638874447905_transformed.jpg"
+    },
+    "zh-tw": {
+      "banner_name": "神鑄賦形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/efada0eb52f63d7e8a090b6cf2328aae_8969869393687426888_transformed.jpg"
+    },
+    "ja": {
+      "banner_name": "神鋳賦形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/27a5787d767693314f40e0eadfc168c2_1169771464865109104_transformed.jpg"
+    },
+    "ko": {
+      "banner_name": "신의 주조",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/39c6d89e584773a0a378b646fecac0a3_8022114870434220735_transformed.jpg"
+    },
+    "es": {
+      "banner_name": "Encarnación divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/42d3892578b254d94bf4aa3f4f66f46b_986725830773383287_transformed.jpg"
+    },
+    "fr": {
+      "banner_name": "Incarnation divine",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/c351f663fcaad0ad0d4eb9f88cd4da9b_5464444228831722736_transformed.jpg"
+    },
+    "ru": {
+      "banner_name": "Воплощение божества",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/055c4cc5fdf7d76417e2a174b333809f_141304513302355862_transformed.jpg"
+    },
+    "th": {
+      "banner_name": "สรรค์สร้างเซียน",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/770397b8cadf4f6dd28a745aa638e4a1_8882643454201110262_transformed.jpg"
+    },
+    "vi": {
+      "banner_name": "Thân Hình Thần Đúc",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/07e47e1a06d05bf9b56b28f944e18989_8217590771419701064_transformed.jpg"
+    },
+    "de": {
+      "banner_name": "Göttliches Werk",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/6d2371be55cd4d48a49c14325bafdb95_2822284545196481117_transformed.jpg"
+    },
+    "id": {
+      "banner_name": "Epitome Invocation",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/f9895d2c7e824496c8b6430a9c5186fb_6019445348112210495_transformed.jpg"
+    },
+    "pt": {
+      "banner_name": "Encarnação Divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/4bf47937a269b618249b481f1b9648fa_3906623720447087676_transformed.jpg"
+    },
+    "tr": {
+      "banner_name": "İlahi Çağrı Etkinlik Dileği",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/74262698e5eb0911891258d121b8daea_3669050905358826555_transformed.jpg"
+    },
+    "it": {
+      "banner_name": "Incarnazione divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/23/0aac7af9afa8a184eb335765de5efb6d_996345791523301489_transformed.jpg"
+    }
+  },
   "21876": {
     "UpOrangeList": [
       10000143
@@ -225,234 +453,6 @@
     "it": {
       "banner_name": "Incarnazione divina",
       "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/09/11/da5ebf89d2dbedba952864eefa1b330f_651058276799957417_transformed.jpg"
-    }
-  },
-  "21805": {
-    "UpOrangeList": [
-      10000120
-    ],
-    "UpPurpleList": [
-      10000121,
-      10000110,
-      10000108
-    ],
-    "UIGF_pool_type": 301,
-    "start_time": "2026/09/01 18:00",
-    "end_time": "2026/09/22 14:59",
-    "version_number": "7.0",
-    "order_number": 2,
-    "zh-cn": {
-      "banner_name": "孤灯夜访",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/ea633682a29be769b52d32744d6d9b8a_5416475972197875744_transformed.jpg"
-    },
-    "en-us": {
-      "banner_name": "Event Wish The Lone Light Knocks at Night",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/c8020ea30bb4b123ddf732556676af01_6926918958511625014_transformed.jpg"
-    },
-    "zh-tw": {
-      "banner_name": "孤燈夜訪",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/fe082c1173d4d27314786c935e7dae82_2455987884809273517_transformed.jpg"
-    },
-    "ja": {
-      "banner_name": "夜に訪う孤灯",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/92da7da3fa7b3d4d8aa551cebbfdcd8c_8687973060011947341_transformed.jpg"
-    },
-    "ko": {
-      "banner_name": "고독한 밤의 등불",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/9575b5ac3711985a062c834476f80221_2872199187097337213_transformed.jpg"
-    },
-    "es": {
-      "banner_name": "Noche de la lámpara solitaria",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/05df400b83bfdda22b3fd1712f0b0847_4821440525263964402_transformed.jpg"
-    },
-    "fr": {
-      "banner_name": "Lumière solitaire en visite nocturne",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/6d89af2e681394fbab6c8df51eb53630_2036906164491163332_transformed.jpg"
-    },
-    "ru": {
-      "banner_name": "Одинокий свет в ночи",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/881d1b138870d4802f9a8709f215994d_7084111406659330875_transformed.jpg"
-    },
-    "th": {
-      "banner_name": "ตะเกียงเดียวดายย่ำราตรี",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/fdc88fcba570142bfba7ef9514097e68_4551993577450618924_transformed.jpg"
-    },
-    "vi": {
-      "banner_name": "Ánh Đèn Đêm Đen",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/4bf5e9ff0289645c932a70991d6ac01b_2367840995874186753_transformed.jpg"
-    },
-    "de": {
-      "banner_name": "Nachtbesuch des einsamen Lichts",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/2fef6bf9c89714dba8a50e6174c3abe4_4953810935792743166_transformed.jpg"
-    },
-    "id": {
-      "banner_name": "Cahaya Temaram Mengetuk di Kala Malam",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/ed7be8b688f9d8a60672acf7eaae8c5f_3419103408958113059_transformed.jpg"
-    },
-    "pt": {
-      "banner_name": "Visita Iluminada da Solidão Noturna",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/eb92e2c381afa21d888574622690faef_4919877640587872736_transformed.jpg"
-    },
-    "tr": {
-      "banner_name": "Yalnız Işığın Gece Ziyareti",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/dcb48b44d05845f51d2639e3f75e5041_637332450676200402_transformed.jpg"
-    },
-    "it": {
-      "banner_name": "Luce solinga che bussa alla notte",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/faa477c364ce92493b30b6bd47b4daac_7457021903213504372_transformed.jpg"
-    }
-  },
-  "21806": {
-    "UpOrangeList": [
-      10000116
-    ],
-    "UpPurpleList": [
-      10000121,
-      10000110,
-      10000108
-    ],
-    "UIGF_pool_type": 400,
-    "start_time": "2026/09/01 18:00",
-    "end_time": "2026/09/22 14:59",
-    "version_number": "7.0",
-    "order_number": 2,
-    "zh-cn": {
-      "banner_name": "聚星源动",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/1a55332fb785a86c501a69918ea52844_7466642129189982555_transformed.jpg"
-    },
-    "en-us": {
-      "banner_name": "Event Wish Astral Actuation",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/b87b45f819f2284482148603dbc7bdaf_1983556728568067434_transformed.jpg"
-    },
-    "zh-tw": {
-      "banner_name": "聚星源動",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/f0184a03887c37853d859499e5b124d6_8741545197013361368_transformed.jpg"
-    },
-    "ja": {
-      "banner_name": "イベント祈願<br/>新星の駆動",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/17000a876688d0996be687616c9d2c88_9164144724681912059_transformed.jpg"
-    },
-    "ko": {
-      "banner_name": "별의 구동",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/e4844bc42b64a6f29604feb1a5b79b3b_6698496851135330317_transformed.jpg"
-    },
-    "es": {
-      "banner_name": "Activación astral",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/a79d9f3cf6543e4fc2218d6906a10cff_7298548961273787889_transformed.jpg"
-    },
-    "fr": {
-      "banner_name": "Exaltation astrale",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/a0976198acd4f133734a30fdee235892_6346070320781053673_transformed.jpg"
-    },
-    "ru": {
-      "banner_name": "Звёздное пробуждение",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/69965d37baafb7d73d314d0ecdd120c1_3158399392978596405_transformed.jpg"
-    },
-    "th": {
-      "banner_name": "พลวัตเคลื่อนดารา",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/46242a63c4a92476b15a87b944b73514_5920493626429795794_transformed.jpg"
-    },
-    "vi": {
-      "banner_name": "Tinh Nguyên Vận Hành",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/9697c5e8550195c329ec2f36e4081264_8690320270587471750_transformed.jpg"
-    },
-    "de": {
-      "banner_name": "Astrale Aktivierung",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/2e725b182e157b0acb03298c294e1b21_3328049913201106977_transformed.jpg"
-    },
-    "id": {
-      "banner_name": "Penggerak Bintang-Bintang",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/dbe2af69a1aefcd3376c585a61ae04ba_8908889537657227351_transformed.jpg"
-    },
-    "pt": {
-      "banner_name": "Pulsar Cósmico",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/f9e58e4916604199f1677a8d146c1501_8993603296585716507_transformed.jpg"
-    },
-    "tr": {
-      "banner_name": "Astral Uyanış Etkinlik Dileği",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/85905226470a88178b71ff3cf3b0dccb_6028446265443780569_transformed.jpg"
-    },
-    "it": {
-      "banner_name": "Attivazione astrale",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/6c071bd080454f1a11b1c5b0b5704aa8_4428568209788920594_transformed.jpg"
-    }
-  },
-  "21808": {
-    "UpOrangeList": [
-      13516,
-      13515
-    ],
-    "UpPurpleList": [
-      11402,
-      12401,
-      13407,
-      14409,
-      15402
-    ],
-    "UIGF_pool_type": 302,
-    "start_time": "2026/09/01 18:00",
-    "end_time": "2026/09/22 14:59",
-    "version_number": "7.0",
-    "order_number": 2,
-    "zh-cn": {
-      "banner_name": "神铸赋形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/81c378b75443f31b4f94d24462b8e10c_963347245316198726_transformed.jpg"
-    },
-    "en-us": {
-      "banner_name": "Event Wish Epitome Invocation",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/3ba94541022f94fb05c68653716f2051_2325434927114078114_transformed.jpg"
-    },
-    "zh-tw": {
-      "banner_name": "神鑄賦形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/67549858f4812c1a84c9bd95a46f570d_121881531538714987_transformed.jpg"
-    },
-    "ja": {
-      "banner_name": "神鋳賦形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/6a8773937f4e2f917dd30cc9e0c3933e_1932388957102818265_transformed.jpg"
-    },
-    "ko": {
-      "banner_name": "신의 주조",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/ff8e3b39491623aa0be4ee62dd7769f6_3394015717082739271_transformed.jpg"
-    },
-    "es": {
-      "banner_name": "Encarnación divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/54c7e772a22e6b908a6f446ee99195f3_2843590879588644990_transformed.jpg"
-    },
-    "fr": {
-      "banner_name": "Incarnation divine",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/d2229a262b93ea8cde1e07042b13e1ed_8622177595543068147_transformed.jpg"
-    },
-    "ru": {
-      "banner_name": "Воплощение божества",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/10fb52750893659bec8e352ab8bec237_5883785473707399498_transformed.jpg"
-    },
-    "th": {
-      "banner_name": "สรรค์สร้างเซียน",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/0d2dcb24f85bf248db03af49324a402f_8759443273148525588_transformed.jpg"
-    },
-    "vi": {
-      "banner_name": "Thân Hình Thần Đúc",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/1431c5c6f49dff27025c017f85e0eb65_7161827306262368988_transformed.jpg"
-    },
-    "de": {
-      "banner_name": "Göttliches Werk",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/30944834ef8ed5e0ada9a6db651ed57e_5648169382545477492_transformed.jpg"
-    },
-    "id": {
-      "banner_name": "Epitome Invocation",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/ace9006bef7b83fd6ccce0343a39b4cf_8760260878319247774_transformed.jpg"
-    },
-    "pt": {
-      "banner_name": "Encarnação Divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/b5246d713bd1bea56993a0b6b6ba1f9d_4023658151315670841_transformed.jpg"
-    },
-    "tr": {
-      "banner_name": "İlahi Çağrı Etkinlik Dileği",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/eaa84312946f70ca21d32f753c8e8d8d_7433368783102769767_transformed.jpg"
-    },
-    "it": {
-      "banner_name": "Incarnazione divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/08/18/92e051ccfedecd4aba818a40b41bb6dc_5449230672799594014_transformed.jpg"
     }
   }
 }
