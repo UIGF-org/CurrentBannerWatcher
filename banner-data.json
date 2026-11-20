@@ -1,4 +1,340 @@
 {
+  "21980": {
+    "UpOrangeList": [
+      10000126
+    ],
+    "UpPurpleList": [
+      10000127,
+      10000121,
+      10000027
+    ],
+    "UIGF_pool_type": 301,
+    "start_time": "2026/11/24 18:00",
+    "end_time": "2026/12/15 14:59",
+    "version_number": "7.2",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "华黍由仪",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/13df3bef523ecca69e3c435d060ceaef_6770791872935227474_transformed.png"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Harmonious Abundance",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e2c619b94dd87549d0d47868b71b60ef_6572500111887862760_transformed.png"
+    },
+    "zh-tw": {
+      "banner_name": "華黍由儀",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/752dd726ec69551251cc35212ca81f22_9088036735544087649_transformed.png"
+    },
+    "ja": {
+      "banner_name": "豊穣の要",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21f94e44d0881d2de26ebcdcf128bc85_2780687745883790132_transformed.png"
+    },
+    "ko": {
+      "banner_name": "사직 의례",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21995c3a1bfd9b8db3fed2b9b95e9e66_2210200271569249249_transformed.png"
+    },
+    "es": {
+      "banner_name": "Abundancia armoniosa",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4e150ec13b7d72e953c3b8547847edde_1106345909340857521_transformed.png"
+    },
+    "fr": {
+      "banner_name": "Abondance harmonieuse",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/16ddaccc14c378d7aee59451b7fd9d00_404816269910260824_transformed.png"
+    },
+    "ru": {
+      "banner_name": "Гармония изобилия",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b45cc03d7f6c9e2edd4b6ea58177f7fe_6810664533722529873_transformed.png"
+    },
+    "th": {
+      "banner_name": "ธัญงามบวงพิธี",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/47189a7dbec23eb8d0a8b3af1273425f_2533854202513837842_transformed.png"
+    },
+    "vi": {
+      "banner_name": "Sung Túc Hài Hòa",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png"
+    },
+    "de": {
+      "banner_name": "Aurora des Überflusses",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/3082de6cc251412284aedf1345bd56e8_6060465851483738939_transformed.png"
+    },
+    "id": {
+      "banner_name": "Harmoni Kelimpahan",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/9c9fe9a19588f29fcd10cb789baecabf_2987668285342901439_transformed.png"
+    },
+    "pt": {
+      "banner_name": "Aurora da Abundância",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5a7fe844df8dd424e9c036f74936c2a4_5269212604627907960_transformed.png"
+    },
+    "tr": {
+      "banner_name": "Bereketin Ahengi Etkinlik Dileği",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/8860e43d32933bdedadce52a385aba01_2320319106838657858_transformed.png"
+    },
+    "it": {
+      "banner_name": "Abbondanza armoniosa",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5d091e1f38d53d869aaf4ef245065030_6547962761938832746_transformed.png"
+    }
+  },
+  "21981": {
+    "UpOrangeList": [
+      10000130
+    ],
+    "UpPurpleList": [
+      10000127,
+      10000121,
+      10000027
+    ],
+    "UIGF_pool_type": 400,
+    "start_time": "2026/11/24 18:00",
+    "end_time": "2026/12/15 14:59",
+    "version_number": "7.2",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "呀吼吼博物志",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4256ccd39bdc05a45022d9c6d296b200_4719553220557750630_transformed.png"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Ya-hoho! Compendium",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/265a5b94d4bb4c579478a2af5074649c_574905966576030019_transformed.png"
+    },
+    "zh-tw": {
+      "banner_name": "呀吼吼博物誌",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e90ad1d68923502b009974002a6fc094_5169576128990999158_transformed.png"
+    },
+    "ja": {
+      "banner_name": "やっふー博物誌",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/fb2034b4c80de9b8cd6088de61afaef3_2668305636672214206_transformed.png"
+    },
+    "ko": {
+      "banner_name": "야호 박물지",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d9f2def9fda6beb8c0a0d8eecaa7c303_6974861869674236406_transformed.png"
+    },
+    "es": {
+      "banner_name": "Yajuuu-pedia",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/7b388b7b7bf418a1799f6712da71e25e_2077072585545331848_transformed.png"
+    },
+    "fr": {
+      "banner_name": "Compendium Ya-hoho!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5a4000e1351a95ae139c7bcc71dcfd4f_998470610639228425_transformed.png"
+    },
+    "ru": {
+      "banner_name": "Энциклопедия я-хо-хо!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/1f418e42a48003abd51042c2179063c5_9052076574105996616_transformed.png"
+    },
+    "th": {
+      "banner_name": "สารานุกรมยะฮู้วว!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/2d94075d47cc9dae72ba2b24f442c34c_7838905442890069136_transformed.png"
+    },
+    "vi": {
+      "banner_name": "Cẩm Nang Ya-hoho!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png"
+    },
+    "de": {
+      "banner_name": "Enzyklopädie Ja-hoho!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4f68eec54688bcb5b340fdf184e2c6e5_8503393197157608646_transformed.png"
+    },
+    "id": {
+      "banner_name": "Kompendium Ya-hoho!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4d92c7dd2176a51c8bc842c9ed39ceac_6491176104195969201_transformed.png"
+    },
+    "pt": {
+      "banner_name": "Compêndio Ya-hoho!",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e48a674a7590fb9df1d9ccf799080088_4682387730528551988_transformed.png"
+    },
+    "tr": {
+      "banner_name": "Ya-hoho! Atlası Etkinlik Dileği",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/18/cc7f02bd6081e4bfb258b51b9d984976_289798285714260817_transformed.png"
+    },
+    "it": {
+      "banner_name": "Ya-hoho-pedia",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/64b445f82b660e721d8872cbaaab1b61_1768668079268405511_transformed.png"
+    }
+  },
+  "21982": {
+    "UpOrangeList": [
+      11519,
+      15516
+    ],
+    "UpPurpleList": [
+      12427,
+      15427,
+      11403,
+      13407,
+      14409
+    ],
+    "UIGF_pool_type": 302,
+    "start_time": "2026/11/24 18:00",
+    "end_time": "2026/12/15 14:59",
+    "version_number": "7.2",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "神铸赋形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cb579498ba97876458fed0e048389b15_7578368260038034536_transformed.png"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Epitome Invocation",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png"
+    },
+    "zh-tw": {
+      "banner_name": "神鑄賦形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/199e6311ce8bcfb7f5a134aaca33a27a_7303152736604925773_transformed.png"
+    },
+    "ja": {
+      "banner_name": "神鋳賦形",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b26f9db202d51fb57997024b94829eb8_3298253154170681200_transformed.png"
+    },
+    "ko": {
+      "banner_name": "신의 주조",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c393696f9b9bd63bacf13f64196d0239_8032238527439595217_transformed.png"
+    },
+    "es": {
+      "banner_name": "Encarnación divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/f642d5de71cd913ce79e6c5edbc353dd_8345731990972017319_transformed.png"
+    },
+    "fr": {
+      "banner_name": "Incarnation divine",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/9a6a7ea21884d14b73e587747fb881e4_7217762650454434589_transformed.png"
+    },
+    "ru": {
+      "banner_name": "Воплощение божества",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/508aeaba66fd0391267d7d5962ec30ff_5466937846760724691_transformed.png"
+    },
+    "th": {
+      "banner_name": "สรรค์สร้างเซียน",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/13f04afe387c14dc23b64861db693777_7186157283360343889_transformed.png"
+    },
+    "vi": {
+      "banner_name": "Thân Hình Thần Đúc",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/14a7f6967242da2dae2541dfac35b67d_8964060943421057427_transformed.png"
+    },
+    "de": {
+      "banner_name": "Göttliches Werk",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/2160cedcdc30340c3c5a0bff8970905b_535458979843579731_transformed.png"
+    },
+    "id": {
+      "banner_name": "Epitome Invocation",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/6e582430d9ff926ef584702089f04219_7486733043842738366_transformed.png"
+    },
+    "pt": {
+      "banner_name": "Encarnação Divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/36062236897a86d11cfaf8b28fdcdac4_6733998886285611275_transformed.png"
+    },
+    "tr": {
+      "banner_name": "İlahi Çağrı Etkinlik Dileği",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/7805167dea76b5616c2f9ea71c585fff_1778037861230674949_transformed.png"
+    },
+    "it": {
+      "banner_name": "Incarnazione divina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b62375939c4de8eb7f72f86d70403e24_4022033215898368271_transformed.png"
+    }
+  },
+  "21983": {
+    "UpOrangeList": [
+      10000111,
+      10000104,
+      10000103,
+      10000102,
+      10000101,
+      14519,
+      15514,
+      11516,
+      14516,
+      12513
+    ],
+    "UpPurpleList": [
+      10000113,
+      10000110,
+      10000105,
+      10000100,
+      15430,
+      14430,
+      13430,
+      12430,
+      11430,
+      15405,
+      15403,
+      15402,
+      15401,
+      14409,
+      14403,
+      14402,
+      14401,
+      13407,
+      13401,
+      12405,
+      12403,
+      12402,
+      12401,
+      11405,
+      11403,
+      11402,
+      11401
+    ],
+    "UIGF_pool_type": 500,
+    "start_time": "2026/11/24 18:00",
+    "end_time": "2026/12/15 14:59",
+    "version_number": "7.2",
+    "order_number": 2,
+    "zh-cn": {
+      "banner_name": "炎天铸名",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/f08a162284444945589b5c867c6291b9_7233332536788565064_transformed.png"
+    },
+    "en-us": {
+      "banner_name": "Event Wish Names Forged Beneath Blazing Skies",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cd78c33a1e5fc32fec8f2879ed0e582b_8764352741366149233_transformed.png"
+    },
+    "zh-tw": {
+      "banner_name": "炎天鑄名",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b83f72f2380ae44a12939e3aa82245ad_6617881103605543208_transformed.png"
+    },
+    "ja": {
+      "banner_name": "集録祈願<br>炎天に刻む名",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a8670c30ab6331544b9a0a79398af7f1_5974339945089928733_transformed.png"
+    },
+    "ko": {
+      "banner_name": "불꽃에 새긴 이름",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/744d40348c6762f673ef6814a4cd82b4_1989457526581456106_transformed.png"
+    },
+    "es": {
+      "banner_name": "Fuego forjanombres",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/0cf3b2d70ca89e11b0d0d0807b5513bb_5424035290874650882_transformed.png"
+    },
+    "fr": {
+      "banner_name": "Noms forgés sous des cieux ardents",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/78741038428ef4a8ebb7084233d44284_641895679643214018_transformed.png"
+    },
+    "ru": {
+      "banner_name": "Пламенная слава",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c665870da29afe5f7ecd8759f9f41f53_7408599219609520330_transformed.png"
+    },
+    "th": {
+      "banner_name": "หลอมนามใต้นภาเพลิง",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/18af0206308c43e6324315e5b4f5f401_7203635726897471259_transformed.png"
+    },
+    "vi": {
+      "banner_name": "Lửa Trời Đúc Tên",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png"
+    },
+    "de": {
+      "banner_name": "Im flammenden Himmel geschmiedete Namen",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a20a0fe2b1518f18cc9733eb6fa51f48_7467937965027295964_transformed.png"
+    },
+    "id": {
+      "banner_name": "Nama yang Ditempa Langit Membara",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/481f24b65795a133a47853232868e749_6791775152151272762_transformed.png"
+    },
+    "pt": {
+      "banner_name": "Nome Forjado nas Chamas",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e44afc9f2a1eea37e32ceb43e7fada40_8709539682781174005_transformed.png"
+    },
+    "tr": {
+      "banner_name": "Alevli Göklerde Dövülen İsim Etkinlik Dileği",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/1ef595bcb5a21582655c5a660b6a8404_7831558047213302905_transformed.png"
+    },
+    "it": {
+      "banner_name": "Nomi forgiati sotto cieli infuocati",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b7d720a72e9bfef7d3ea48a11f80a12d_5286345171946990579_transformed.png"
+    }
+  },
   "21997": {
     "UpOrangeList": [
       10000136
