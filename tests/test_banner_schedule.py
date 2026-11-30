@@ -78,7 +78,7 @@ def test_numeric_and_chinese_sources_may_corroborate_when_they_agree():
     result = resolve(
         [
             update_details(21789, "「月之八」", "2026/07/01 06:00"),
-            maintenance_notice(21779, "6.7", "2026/07/01 06:00"),
+            maintenance_notice(21779, "6.7", "2026/07/01 06:00:00"),
         ]
     )
 

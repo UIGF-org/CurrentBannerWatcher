@@ -119,14 +119,14 @@ def test_item_ids_are_cached_for_the_duration_of_a_run():
     assert client.names == ["A", "B"]
 
 
-class MissingItemClient:
-    def post_json(self, url, *, body, context, retry):
-        return JsonHttpResponse(payload={}, status_code=200, text="{}")
+@pytest.mark.parametrize("payload", [{}, {"item_id": 0}])
+def test_item_lookup_rejects_an_invalid_item_id(payload):
+    class InvalidItemClient:
+        def post_json(self, url, *, body, context, retry):
+            return JsonHttpResponse(payload=payload, status_code=200, text="{}")
 
-
-def test_item_lookup_rejects_a_missing_item_id():
     with pytest.raises(ValueError, match="invalid item_id name=Unknown"):
-        main.get_item_id_by_name("Unknown", MissingItemClient())
+        main.get_item_id_by_name("Unknown", InvalidItemClient())
 
 
 def test_missing_localization_falls_back_to_chinese_metadata(caplog):
@@ -155,6 +155,7 @@ def test_missing_localization_falls_back_to_chinese_metadata(caplog):
         for language in LANGUAGES
     }
     by_id["ja"] = {}
+    by_id["ko"][42].pop("banner")
     snapshot = AnnouncementSnapshot(ordered={}, by_id=by_id)
 
     with caplog.at_level(logging.WARNING):
@@ -163,7 +164,11 @@ def test_missing_localization_falls_back_to_chinese_metadata(caplog):
     japanese = next(meta for meta in localized if meta.lang == "ja")
     assert japanese.name == chinese_meta.name
     assert japanese.banner_image_url == chinese_meta.banner_image_url
+    korean = next(meta for meta in localized if meta.lang == "ko")
+    assert korean.name == "name-ko"
+    assert korean.banner_image_url == chinese_meta.banner_image_url
     assert "language=ja ann_id=42" in caplog.text
+    assert "language=ko ann_id=42" in caplog.text
 
 
 def test_run_forwards_the_configured_mode(monkeypatch):

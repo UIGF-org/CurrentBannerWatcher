@@ -191,7 +191,7 @@
           10000121,
           10000027
         ],
-        "Name": "Event Wish Harmonious Abundance",
+        "Name": "Harmonious Abundance",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e2c619b94dd87549d0d47868b71b60ef_6572500111887862760_transformed.png",
@@ -211,7 +211,7 @@
           10000121,
           10000027
         ],
-        "Name": "Event Wish Ya-hoho! Compendium",
+        "Name": "Ya-hoho! Compendium",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/265a5b94d4bb4c579478a2af5074649c_574905966576030019_transformed.png",
@@ -234,7 +234,7 @@
           13407,
           14409
         ],
-        "Name": "Event Wish Epitome Invocation",
+        "Name": "Epitome Invocation",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png",
@@ -287,7 +287,7 @@
           11402,
           11401
         ],
-        "Name": "Event Wish Names Forged Beneath Blazing Skies",
+        "Name": "Names Forged Beneath Blazing Skies",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cd78c33a1e5fc32fec8f2879ed0e582b_8764352741366149233_transformed.png",
@@ -307,7 +307,7 @@
           10000088,
           10000045
         ],
-        "Name": "Event Wish Myriad Patterns Unfold",
+        "Name": "Myriad Patterns Unfold",
         "Version": "7.2",
         "Order": 1,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/3cd76fed0001990a4f53fc06ad510ccd_794691239659394631_transformed.png",
@@ -350,7 +350,7 @@
           12405,
           15405
         ],
-        "Name": "Event Wish Epitome Invocation",
+        "Name": "Epitome Invocation",
         "Version": "7.2",
         "Order": 1,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/d3a5d8754d2fb660034928d788e65b56_7742835065218102399_transformed.png",
@@ -649,7 +649,7 @@
           11402,
           11401
         ],
-        "Name": "集録祈願<br>炎天に刻む名",
+        "Name": "炎天に刻む名",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a8670c30ab6331544b9a0a79398af7f1_5974339945089928733_transformed.png",
@@ -2117,7 +2117,7 @@
           10000088,
           10000045
         ],
-        "Name": "Permohonan Beragam Pola Terbentang",
+        "Name": "Beragam Pola Terbentang",
         "Version": "7.2",
         "Order": 1,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/8da02f604ce14eb870b372fe2ba7e595_802686005280163590_transformed.png",
@@ -2363,7 +2363,7 @@
           10000121,
           10000027
         ],
-        "Name": "Bereketin Ahengi Etkinlik Dileği",
+        "Name": "Bereketin Ahengi",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/8860e43d32933bdedadce52a385aba01_2320319106838657858_transformed.png",
@@ -2383,7 +2383,7 @@
           10000121,
           10000027
         ],
-        "Name": "Ya-hoho! Atlası Etkinlik Dileği",
+        "Name": "Ya-hoho! Atlası",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/18/cc7f02bd6081e4bfb258b51b9d984976_289798285714260817_transformed.png",
@@ -2406,7 +2406,7 @@
           13407,
           14409
         ],
-        "Name": "İlahi Çağrı Etkinlik Dileği",
+        "Name": "İlahi Çağrı",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/7805167dea76b5616c2f9ea71c585fff_1778037861230674949_transformed.png",
@@ -2459,7 +2459,7 @@
           11402,
           11401
         ],
-        "Name": "Alevli Göklerde Dövülen İsim Etkinlik Dileği",
+        "Name": "Alevli Göklerde Dövülen İsim",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/1ef595bcb5a21582655c5a660b6a8404_7831558047213302905_transformed.png",

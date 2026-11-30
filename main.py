@@ -6,7 +6,6 @@ import sys
 from pathlib import Path
 from urllib.parse import urlencode
 
-from bs4 import BeautifulSoup
 from announcement_client import (
     ANNOUNCEMENT_URL,
     AnnouncementSnapshot,
@@ -14,8 +13,11 @@ from announcement_client import (
     fetch_announcement_snapshot,
 )
 from banner_constants import TARGET_LANGUAGES
+from banner_parser import get_banner_name_by_subtitle, parse_banner_details
 from banner_schedule import (
     BannerScheduleResolutionError,
+    parse_banner_timestamp,
+    resolve_absolute_banner_version,
     resolve_relative_banner_start,
 )
 from push import create_banner, validate_run_mode
@@ -100,7 +102,7 @@ def get_item_id_by_name(name: str, client: HttpClient | None = None) -> int:
     )
     logger.debug("%s[API] UIGF API result: %s -> %s", Fore.BLUE, name, response.payload)
     item_id = response.payload.get("item_id")
-    if type(item_id) is not int:
+    if type(item_id) is not int or item_id <= 0:
         raise ValueError(
             f"UIGF item lookup returned invalid item_id name={name}: {item_id!r}"
         )
@@ -120,62 +122,6 @@ def resolve_item_ids(
     return resolved
 
 
-def get_banner_name_by_subtitle(subtitle: str) -> str:
-    # CHS
-    subtitle = subtitle.replace("」祈愿", "")
-    subtitle = subtitle.replace("「", "")
-    # EN-US
-    subtitle = subtitle.replace("Event Wish - ", "")
-    # CHT
-    subtitle = subtitle.replace("」祈願", "")
-    subtitle = subtitle.replace("「", "")
-    # JP
-    subtitle = subtitle.replace(r"イベント祈願<br />", "")
-    subtitle = subtitle.replace("集録祈願<br />", "")
-    subtitle = subtitle.replace("」", "")
-    # KO
-    subtitle = subtitle.replace("「", "")
-    subtitle = subtitle.replace("」 기원", "")
-    subtitle = subtitle.replace(" 기원", "")
-    # ES
-    subtitle = subtitle.replace("Gachapón «", "")
-    subtitle = subtitle.replace("»", "")
-    # FR
-    subtitle = subtitle.replace("Vœux « ", "")
-    subtitle = subtitle.replace("Vœux « ", "")
-    subtitle = subtitle.replace(" »", "")
-    subtitle = subtitle.replace(" ", "")
-    # RU
-    subtitle = subtitle.replace("Молитва «", "")
-    subtitle = subtitle.replace("»", "")
-    subtitle = subtitle.replace("Молитва: ", "")
-    # TH
-    subtitle = subtitle.replace("การอธิษฐาน \"", "")
-    subtitle = subtitle.replace("\"", "")
-    # VI
-    subtitle = subtitle.replace("Cầu Nguyện \"", "")
-    subtitle = subtitle.replace("\"", "")
-    subtitle = subtitle.replace("Cầu Nguyện ", "")
-    # DE
-    subtitle = subtitle.replace("Gebet „", "")
-    subtitle = subtitle.replace("“", "")
-    # ID
-    subtitle = subtitle.replace("Event Permohonan \"", "")
-    subtitle = subtitle.replace("\"", "")
-    subtitle = subtitle.replace("Event Permohonan ", "")
-    # PT
-    subtitle = subtitle.replace("Oração \"", "")
-    subtitle = subtitle.replace("\"", "")
-    subtitle = subtitle.replace("Oração ", "")
-    # TR
-    subtitle = subtitle.replace("\" Etkinliği Dileği", "")
-    subtitle = subtitle.replace(" Etkinliği Dileği", "")
-    subtitle = subtitle.replace("\"", "")
-    # IT
-    subtitle = subtitle.replace("Desiderio ", "")
-    return subtitle
-
-
 def announcement_to_banner_meta(
     chs_ann: dict,
     all_announcements: list,
@@ -183,124 +129,26 @@ def announcement_to_banner_meta(
     item_id_cache: dict[str, int] | None = None,
     client: HttpClient | None = None,
 ) -> list[BannerMeta] | None:
-    """
-    Convert an announcement to a list of BannerMeta objects, each list represent a banner in different language.
-    Uses the CHS announcement as the base to parse most of the data and other languages data inherit from CHS.
-    """
+    """Read the Chinese wish announcement and localize it for every language."""
     print_separator()
-    http_client = client or get_default_http_client()
-    resolved_item_ids = item_id_cache if item_id_cache is not None else {}
-    uigf_pool_type = 0
-
-    banner_name = get_banner_name_by_subtitle(chs_ann["subtitle"])  # BannerMeta.name
-    banner_image_url = chs_ann.get("banner", "")  # BannerMeta.banner_image_url
-    content_text = BeautifulSoup(chs_ann["content"], "html.parser").text
-    logger.info("%s[Content] Content text: %s", Fore.GREEN, content_text)
-    if "概率UP" in chs_ann["title"]:
-        logger.info("")
-        if "概率提升角色" in content_text:
-            if "※ 本祈愿属于「角色活动祈愿」" in content_text:
-                uigf_pool_type = 301
-            elif "※ 本祈愿属于「角色活动祈愿-2」" in content_text:
-                uigf_pool_type = 400
-            # Character Banner
-            characters_re_list = re.findall(r"[\u4e00-\u9fa5]+(?=\(风\)|\(火\)|\(水\)|\(冰\)|\(雷\)|\(岩\)|\(草\))", content_text)
-            characters_list = []
-            [characters_list.append(x) for x in characters_re_list if x not in characters_list]
-            characters_id_list = resolve_item_ids(characters_list, resolved_item_ids, http_client)
-            logger.info("\n%s[Character Parsing] Characters list: %s", Fore.MAGENTA, characters_list)
-            logger.info("%s[Character Parsing] Characters ID list: %s", Fore.MAGENTA, characters_id_list)
-            if len(characters_id_list) != 4:
-                raise RuntimeError("Character banner must have 4 characters")
-            orange_id_list = [characters_id_list[0]]
-            purple_id_list = characters_id_list[1:]
-            logger.info("%s[Character Parsing] Orange ID: %s", Fore.MAGENTA, orange_id_list)
-            logger.info("%s[Character Parsing] Purple ID: %s\n", Fore.MAGENTA, purple_id_list)
-        elif "神铸赋形" in chs_ann["subtitle"]:
-            uigf_pool_type = 302
-            weapon_re_list = re.findall(r"·([\u4e00-\u9fa5]+)", content_text)
-            weapon_list = []
-            [weapon_list.append(x) for x in weapon_re_list if x not in weapon_list]
-            weapon_id_list = resolve_item_ids(weapon_list, resolved_item_ids, http_client)
-            logger.info("\n%s[Weapon Parsing] Weapon list: %s", Fore.MAGENTA, weapon_list)
-            logger.info("%s[Weapon Parsing] Weapon ID list: %s", Fore.MAGENTA, weapon_id_list)
-            if len(weapon_id_list) != 7:
-                raise RuntimeError("Weapon banner must have 7 weapons")
-            orange_id_list = weapon_id_list[:2]
-            purple_id_list = weapon_id_list[2:]
-            logger.info("%s[Weapon Parsing] Orange ID: %s", Fore.MAGENTA, orange_id_list)
-            logger.info("%s[Weapon Parsing] Purple ID: %s\n", Fore.MAGENTA, purple_id_list)
-        else:
-            raise RuntimeError("Unknown banner type")
-    elif "本祈愿属于「集录祈愿」" in content_text:
-        uigf_pool_type = 500
-        content_text_no_space = content_text.replace(" ", "")
-        orange_characters_re_list = re.search(r"5星角色：(?P<r>.*?)5星武器：", content_text_no_space).group("r").split("/")
-        logger.info("%s[Gacha Parsing] Orange characters re list: %s", Fore.CYAN, orange_characters_re_list)
-        purple_characters_re_list = re.search(r"4星角色：(?P<r>.*?)(?=4星武器：)", content_text_no_space).group("r").split("/")
-        logger.info("%s[Gacha Parsing] Purple characters re list: %s", Fore.CYAN, purple_characters_re_list)
-        orange_weapons_re_list = re.search(r"5星武器：(?P<r>.*?)4星角色：", content_text_no_space).group("r").split("/")
-        logger.info("%s[Gacha Parsing] Orange weapons re list: %s", Fore.CYAN, orange_weapons_re_list)
-        purple_weapons_re_list = re.search(r"4星武器：(?P<r>.*?)(?=※)", content_text_no_space).group("r").split("/")
-        logger.info("%s[Gacha Parsing] Purple weapons re list: %s", Fore.CYAN, purple_weapons_re_list)
-        orange_list = []
-        [orange_list.append(x) for x in orange_characters_re_list if x not in orange_list]
-        [orange_list.append(x) for x in orange_weapons_re_list if x not in orange_list]
-        purple_list = []
-        [purple_list.append(x) for x in purple_characters_re_list if x not in purple_list]
-        [purple_list.append(x) for x in purple_weapons_re_list if x not in purple_list]
-
-        orange_id_list = resolve_item_ids(orange_list, resolved_item_ids, http_client)
-        purple_id_list = resolve_item_ids(purple_list, resolved_item_ids, http_client)
-        logger.info("%s[Gacha Parsing] Orange list: %s", Fore.CYAN, orange_list)
-        logger.info("%s[Gacha Parsing] Purple list: %s", Fore.CYAN, purple_list)
-        logger.info("%s[Gacha Parsing] Orange ID list: %s", Fore.CYAN, orange_id_list)
-        logger.info("%s[Gacha Parsing] Purple ID list: %s", Fore.CYAN, purple_id_list)
-        logger.info("%s[Gacha Parsing] Total count of Orange: %s", Fore.CYAN, len(orange_id_list))
-        logger.info("%s[Gacha Parsing] Total count of Purple: %s\n", Fore.CYAN, len(purple_id_list))
-    else:
-        logger.info("%s[Content] Not a banner announcement: %s\n", Fore.LIGHTYELLOW_EX, chs_ann["subtitle"])
+    details = parse_banner_details(chs_ann)
+    if details is None:
+        logger.info("%s[Content] Not a banner announcement: %s", Fore.LIGHTYELLOW_EX, chs_ann["subtitle"])
         return None
 
-    if uigf_pool_type != 0:
-        if uigf_pool_type != 500:
-            time_pattern = (r"(?:〓祈愿介绍〓祈愿时间概率提升(?:角色|武器)（5星）概率提升(?:角色|武器)（4星）"
-                            r"(<t class=\"(?:(t_lc)|(t_gl))\">)?)"
-                            r"(?P<start>((\d\.\d|「月之[一二三四五六七八九]」)版本更新后)|(20\d{2}/\d{2}/\d{2} \d{2}:\d{2}(:\d{2})?))"
-                            r"(?:(</t>)?( )?~( )?<t class=\"(?:(t_lc)|(t_gl))\">)"
-                            r"(?P<end>20\d{2}/\d{2}/\d{2} \d{2}:\d{2}(:\d{2})?)")
-        else:
-            time_pattern = (r"(?:〓祈愿介绍〓祈愿时间可定轨5星角色可定轨5星武器"
-                            r"(<t class=\"(?:(t_lc)|(t_gl))\">)?)"
-                            r"(?P<start>((\d\.\d|「月之[一二三四五六七八九]」)版本更新后)|(20\d{2}/\d{2}/\d{2} \d{2}:\d{2}(:\d{2})?))"
-                            r"(?:(</t>)?( )?~( )?<t class=\"(?:(t_lc)|(t_gl))\">)"
-                            r"(?P<end>20\d{2}/\d{2}/\d{2} \d{2}:\d{2}(:\d{2})?)")
-        try:
-            content_text = content_text.replace(' contenteditable="false"', "")
-            time_result = re.search(time_pattern, content_text)
-            start_time = time_result.group("start")
-            end_time = time_result.group("end")
-            logger.info("%s[Time Parsing] Found banner time: %s ~ %s", Fore.LIGHTRED_EX, start_time, end_time)
-        except AttributeError as exc:
-            raise ValueError(
-                f"Unknown time format\nAnnouncement Content: {content_text}\nPattern: {time_pattern}"
-            ) from exc
-        if "更新后" in start_time:
-            order = 1
-            logger.debug(
-                "%s[Time Parsing] Start time is relative, need to find accurate time in update log",
-                Fore.LIGHTRED_EX,
-            )
-            version_match = re.search(r"^(\d\.\d|「月之[一二三四五六七八九]」)", start_time)
-            if version_match:
-                version_text = version_match.group(0)
-                if "月之" in version_text:
-                    version = convert_chinese_version(version_text)
-                else:
-                    version = version_text
-            else:
-                raise ValueError(f"Unknown version format in start_time: {start_time}")
+    announcement_id = chs_ann["ann_id"]
+    banner_name = get_banner_name_by_subtitle(chs_ann["subtitle"], "zh-cn")
+    if not banner_name:
+        raise ValueError(f"Missing Chinese wish name ann_id={announcement_id}")
 
+    start_time = details.start_time
+    try:
+        if start_time.endswith("版本更新后"):
+            order = 1
+            version_text = start_time.removesuffix("版本更新后")
+            version = convert_chinese_version(version_text)
+            if not re.fullmatch(r"\d+\.\d+", version):
+                raise BannerScheduleResolutionError(f"Unknown wish version {version_text!r}")
             resolution = resolve_relative_banner_start(
                 version_text=version_text,
                 numeric_version=version,
@@ -310,46 +158,40 @@ def announcement_to_banner_meta(
             start_time = resolution.start_time
             for evidence in resolution.evidence:
                 logger.info(
-                    "%s[Patch Note] Schedule evidence: type=%s ann_id=%s "
-                    "subtitle=%s start_time=%s",
-                    Fore.LIGHTBLUE_EX,
+                    "[Patch Note] Schedule evidence: type=%s ann_id=%s subtitle=%s start_time=%s",
                     evidence.source_type,
                     evidence.announcement_id,
                     evidence.subtitle,
                     evidence.start_time,
                 )
-            logger.info("%s[Patch Note] Found patch time: %s", Fore.LIGHTBLUE_EX, start_time)
         else:
-            version = "99.99"
             order = 2
-            for b in all_announcements:
-                if "版本更新说明" in b["subtitle"]:
-                    version_match = re.search(r"^(\d+\.\d+|「月之[一二三四五六七八九]」)", b["subtitle"])
-                    if version_match:
-                        version_text = version_match.group(0)
-                        if "月之" in version_text:
-                            version = convert_chinese_version(version_text)
-                        else:
-                            version = version_text
-                    break
-            if version == "99.99":
-                raise ValueError("No update log found")
-    else:
-        return None
+            version = resolve_absolute_banner_version(
+                start_time=start_time,
+                announcements=all_announcements,
+                chinese_version_map=CHINESE_VERSION_MAP,
+            )
+        if parse_banner_timestamp(details.end_time) <= parse_banner_timestamp(start_time):
+            raise BannerScheduleResolutionError(f"Wish end {details.end_time} must follow {start_time}")
+    except BannerScheduleResolutionError as exc:
+        raise BannerScheduleResolutionError(f"Cannot resolve wish ann_id={announcement_id}: {exc}") from exc
 
+    http_client = client or get_default_http_client()
+    item_ids = item_id_cache if item_id_cache is not None else {}
+    banner_image_url = chs_ann.get("banner") or ""
     banner_meta = BannerMeta(
         lang="zh-cn",
-        ann_id=chs_ann["ann_id"],
+        ann_id=announcement_id,
         version=version,
         order=order,
         name=banner_name,
-        uigf_banner_type=uigf_pool_type,
+        uigf_banner_type=details.wish_type,
         banner_image_url=banner_image_url,
         banner_image_url_backup=banner_image_url,
         start_time=start_time,
-        end_time=end_time,
-        up_orange_list=orange_id_list,
-        up_purple_list=purple_id_list
+        end_time=details.end_time,
+        up_orange_list=resolve_item_ids(details.five_star_items, item_ids, http_client),
+        up_purple_list=resolve_item_ids(details.four_star_items, item_ids, http_client),
     )
     logger.info("\n%s[BannerMeta] %s", Fore.LIGHTGREEN_EX, banner_meta.model_dump_json())
     return localize_banner_meta(banner_meta, snapshot)
@@ -364,19 +206,20 @@ def localize_banner_meta(
     for language in TARGET_LANGUAGES:
         localized_meta = chinese_meta.model_copy()
         localized_meta.lang = language
-        matched_announcement = snapshot.by_id[language].get(chinese_meta.ann_id)
-        if matched_announcement is None:
+        matched_announcement = snapshot.by_id[language].get(chinese_meta.ann_id, {})
+        subtitle = matched_announcement.get("subtitle")
+        image = matched_announcement.get("banner")
+        name = get_banner_name_by_subtitle(subtitle, language) if isinstance(subtitle, str) else ""
+        image_url = image.strip() if isinstance(image, str) else ""
+        if not name or not image_url:
             logger.warning(
-                "Missing localized banner announcement language=%s ann_id=%s; "
-                "falling back to zh-cn name and image",
+                "Incomplete localized banner announcement language=%s ann_id=%s; "
+                "falling back to zh-cn for missing fields",
                 language,
                 chinese_meta.ann_id,
             )
-        else:
-            localized_meta.name = get_banner_name_by_subtitle(
-                matched_announcement["subtitle"]
-            )
-            localized_meta.banner_image_url = matched_announcement.get("banner", "")
+        localized_meta.name = name or chinese_meta.name
+        localized_meta.banner_image_url = image_url or chinese_meta.banner_image_url
         logger.info(
             "%s[BannerMeta] %s",
             Fore.LIGHTGREEN_EX,
@@ -491,6 +334,9 @@ def refresh_all_banner_data(client: HttpClient | None = None) -> None:
                     "banner_image": lang_banner.banner_image_url
                 }
             return_result[this_banner_ann_id] = this_banner_dict
+    if not return_result:
+        raise ValueError("No banner announcements were extracted")
+
     try:
         Path("banner-data.json").write_text(
             json.dumps(return_result, indent=2, ensure_ascii=False),

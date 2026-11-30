@@ -1,6 +1,7 @@
 import html
 import re
 from dataclasses import dataclass
+from datetime import datetime
 from typing import Any, Mapping, Sequence
 
 from bs4 import BeautifulSoup
@@ -41,6 +42,14 @@ class ScheduleEvidence:
 class ScheduleResolution:
     start_time: str
     evidence: tuple[ScheduleEvidence, ...]
+
+
+def parse_banner_timestamp(value: str) -> datetime:
+    time_format = "%Y/%m/%d %H:%M:%S" if value.count(":") == 2 else "%Y/%m/%d %H:%M"
+    try:
+        return datetime.strptime(value, time_format)
+    except ValueError as exc:
+        raise BannerScheduleResolutionError(f"Invalid schedule timestamp {value!r}") from exc
 
 
 def _plain_announcement_text(content: str) -> str:
@@ -156,7 +165,7 @@ def resolve_relative_banner_start(
             f"expected one of: {expected}"
         )
 
-    times = {item.start_time for item in evidence}
+    times = {parse_banner_timestamp(item.start_time) for item in evidence}
     if len(times) != 1:
         details = ", ".join(
             f"{item.source_type} ann_id={item.announcement_id} time={item.start_time}"
@@ -170,3 +179,46 @@ def resolve_relative_banner_start(
         start_time=evidence[0].start_time,
         evidence=tuple(evidence),
     )
+
+
+def resolve_absolute_banner_version(
+    *,
+    start_time: str,
+    announcements: Sequence[dict[str, Any]],
+    chinese_version_map: Mapping[str, str],
+) -> str:
+    """Associate a dated wish with the most recent patch that had started."""
+    banner_start = parse_banner_timestamp(start_time)
+    versions: dict[str, str] = {}
+    for announcement in announcements:
+        subtitle = announcement.get("subtitle", "")
+        if not isinstance(subtitle, str):
+            continue
+        for suffix in _SOURCE_SUFFIXES.values():
+            if subtitle.endswith(suffix):
+                version_text = subtitle.removesuffix(suffix)
+                version = chinese_version_map.get(version_text, version_text)
+                if re.fullmatch(r"\d+\.\d+", version):
+                    versions[version] = version_text
+
+    applicable: list[tuple[datetime, str]] = []
+    for version, version_text in versions.items():
+        resolution = resolve_relative_banner_start(
+            version_text=version_text,
+            numeric_version=version,
+            announcements=announcements,
+            chinese_version_map=chinese_version_map,
+        )
+        patch_start = parse_banner_timestamp(resolution.start_time)
+        if patch_start <= banner_start:
+            applicable.append((patch_start, version))
+
+    if not applicable:
+        raise BannerScheduleResolutionError(f"No update schedule found at wish start {start_time}")
+    latest_start = max(timestamp for timestamp, _ in applicable)
+    latest_versions = [version for timestamp, version in applicable if timestamp == latest_start]
+    if len(latest_versions) != 1:
+        raise BannerScheduleResolutionError(
+            f"Multiple versions match wish start {start_time}: {', '.join(latest_versions)}"
+        )
+    return latest_versions[0]
