@@ -115,69 +115,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "万序衍盈",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/e7b65420c62ff398875eb880320b5a17_7049181101305483859_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/e7b65420c62ff398875eb880320b5a17_7049181101305483859_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "众水的颂诗",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/044a516ed0c272772dc47a2d263623c4_8279758139993107403_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/044a516ed0c272772dc47a2d263623c4_8279758139993107403_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "神铸赋形",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1c310d17afae82dd7bb7372cbeaed743_4075456262757058792_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/1c310d17afae82dd7bb7372cbeaed743_4075456262757058792_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "en-us": [
@@ -295,69 +232,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Myriad Patterns Unfold",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/3cd76fed0001990a4f53fc06ad510ccd_794691239659394631_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/3cd76fed0001990a4f53fc06ad510ccd_794691239659394631_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Chanson of Many Waters",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/2c8c069aa5b229366b959448bffd3246_2432052726259589754_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/2c8c069aa5b229366b959448bffd3246_2432052726259589754_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Epitome Invocation",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/d3a5d8754d2fb660034928d788e65b56_7742835065218102399_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/d3a5d8754d2fb660034928d788e65b56_7742835065218102399_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -477,69 +351,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "萬序衍盈",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/06974d4bab58ab4410620ba2d820dd7b_1406345986705952475_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/06974d4bab58ab4410620ba2d820dd7b_1406345986705952475_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "眾水的頌詩",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/d0bf197374c5115057e5dc53732a4884_3942485985963304982_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/d0bf197374c5115057e5dc53732a4884_3942485985963304982_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "神鑄賦形",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/30aba747b1e52a2d4698026e713fc253_3938029565142185651_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/30aba747b1e52a2d4698026e713fc253_3938029565142185651_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "ja": [
@@ -657,69 +468,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "万物に通ずる理",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/6541b87effbd616aa90db8992a80bf12_4310090031969920234_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/6541b87effbd616aa90db8992a80bf12_4310090031969920234_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "衆の水の頌歌",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/2b43489b4be1fad7a86c2d23cbcbc378_376733214884305971_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/2b43489b4be1fad7a86c2d23cbcbc378_376733214884305971_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "神鋳賦形",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/349301ca598d18bc19c3d89094ba12c7_3880376989857081479_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/349301ca598d18bc19c3d89094ba12c7_3880376989857081479_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -839,69 +587,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "만물의 법칙",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/e89a86eb194a856de345c992d4bdfdc9_5245307230169491029_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/e89a86eb194a856de345c992d4bdfdc9_5245307230169491029_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "물들의 찬송시",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/db915f60ac75225ca4d460d065ec384e_83677260955794093_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/db915f60ac75225ca4d460d065ec384e_83677260955794093_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "신의 주조",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/98ee701f3b893bc491cc6403cfae6b6b_7057642165480550426_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/98ee701f3b893bc491cc6403cfae6b6b_7057642165480550426_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "es": [
@@ -1020,69 +705,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Pautas sin fin",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/014283c310031c92eff3d0f39cc58b19_3410455266556339386_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/014283c310031c92eff3d0f39cc58b19_3410455266556339386_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Oda a todas las aguas",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6bd5fbe74acad5e2bf25c5a020642741_2114256824460696550_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/6bd5fbe74acad5e2bf25c5a020642741_2114256824460696550_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Encarnación divina",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/3ae5943c29398867803c3e9991d04a79_2345469986487160240_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/3ae5943c29398867803c3e9991d04a79_2345469986487160240_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "fr": [
@@ -1116,7 +738,7 @@
           10000121,
           10000027
         ],
-        "Name": "Compendium Ya-hoho!",
+        "Name": "Compendium Ya-hoho !",
         "Version": "7.2",
         "Order": 2,
         "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5a4000e1351a95ae139c7bcc71dcfd4f_998470610639228425_transformed.png",
@@ -1200,69 +822,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Foisonnement des motifs",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/854b12794a0c645118821f4a2d88520e_4132856103645417484_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/854b12794a0c645118821f4a2d88520e_4132856103645417484_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Chant de toutes les eaux",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/cc81692e05c75eb417574e694a1368e9_1242151953741925218_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/cc81692e05c75eb417574e694a1368e9_1242151953741925218_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Incarnation divine",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/2b9be266a9b5a0a92c31f3438cb57ed6_7616385880197620268_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/2b9be266a9b5a0a92c31f3438cb57ed6_7616385880197620268_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -1382,69 +941,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Мириады возможностей",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/4c6140dff54897c5920a05c283cad71d_5803122295317535358_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/4c6140dff54897c5920a05c283cad71d_5803122295317535358_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Песнь водам мира",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/7c799240ede77275ed1c591e03b1163c_2223236023174949655_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/7c799240ede77275ed1c591e03b1163c_2223236023174949655_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Воплощение божества",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/6df0e31aa886de3b0bb92de3022e59ca_6324041006635265293_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/6df0e31aa886de3b0bb92de3022e59ca_6324041006635265293_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "th": [
@@ -1562,69 +1058,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "หมื่นระเบียบงามบริบูรณ์",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/ab927ce2545df5dc09850fb23e936d3b_173021333079329440_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/ab927ce2545df5dc09850fb23e936d3b_173021333079329440_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "ขับขานลำเนาธาร",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/b3fd218be5ff4310bf789d1911f4e416_3950840252203452816_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/b3fd218be5ff4310bf789d1911f4e416_3950840252203452816_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "สรรค์สร้างเซียน",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/443873587268d78e3747e11d395dae97_5630460707964851709_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/443873587268d78e3747e11d395dae97_5630460707964851709_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -1744,69 +1177,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Trật Tự Diễn Tiến",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/c9049414de354d8604bdb628629916d4_8674588359565527219_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/c9049414de354d8604bdb628629916d4_8674588359565527219_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Muôn Nước Ca Tụng",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/7a996a4aa0f8c28e13c062c8b5b4672d_7441764387343256228_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/7a996a4aa0f8c28e13c062c8b5b4672d_7441764387343256228_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Thân Hình Thần Đúc",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/b4ab5cbb90e172d2869740b8391ec2d2_2690389643268801221_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/b4ab5cbb90e172d2869740b8391ec2d2_2690389643268801221_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "de": [
@@ -1924,69 +1294,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Fülle unzähliger Muster",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/1c33429245fcd00adb2639d1c8180b83_2024240842791793733_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/1c33429245fcd00adb2639d1c8180b83_2024240842791793733_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Chanson der Ströme",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/ede3846e35c0357f1ec6f173dffc27bb_3989449530769020274_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/ede3846e35c0357f1ec6f173dffc27bb_3989449530769020274_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Göttliches Werk",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1a8c4bbcad961da907851112649cad15_9156324639347248772_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/1a8c4bbcad961da907851112649cad15_9156324639347248772_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -2106,69 +1413,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Beragam Pola Terbentang",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/8da02f604ce14eb870b372fe2ba7e595_802686005280163590_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/8da02f604ce14eb870b372fe2ba7e595_802686005280163590_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Kidung Semesta Perairan",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/7e6de361c701f7ef33ecd784b79daacc_1883555541841076430_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/7e6de361c701f7ef33ecd784b79daacc_1883555541841076430_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Epitome Invocation",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/4d16fe2a315007343eec3cb90f1d641d_8002705910518727688_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/4d16fe2a315007343eec3cb90f1d641d_8002705910518727688_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "pt": [
@@ -2286,69 +1530,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Raciocínio Ilimitado",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/9081acb19b62f5d796286f16af4ce400_4597945854015846070_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/9081acb19b62f5d796286f16af4ce400_4597945854015846070_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Ode às Águas",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/a31a00e2c46ab9dcea2bf552d3fa467b_5875602120383882514_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/a31a00e2c46ab9dcea2bf552d3fa467b_5875602120383882514_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Encarnação Divina",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/ca415d54c982eb3b87583c2337dce0e8_6648459105616303270_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/ca415d54c982eb3b87583c2337dce0e8_6648459105616303270_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ],
@@ -2468,69 +1649,6 @@
         "To": "2026-12-15T14:59",
         "Type": 500
       }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Sonsuz Düzen Taşkını",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/27b4f8dc812115a74c8bf55e8405b4bd_7420019957707522005_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/27b4f8dc812115a74c8bf55e8405b4bd_7420019957707522005_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Tüm Suların Şarkısı",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/3357c1e39aa18720908acac26792f475_4545875245689222717_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/3357c1e39aa18720908acac26792f475_4545875245689222717_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "İlahi Çağrı",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/4c329d72346ec095b5c9cc3055c7ff41_4998372101774188952_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/4c329d72346ec095b5c9cc3055c7ff41_4998372101774188952_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
-      }
     ]
   ],
   "it": [
@@ -2648,69 +1766,6 @@
         "From": "2026-11-24T18:00",
         "To": "2026-12-15T14:59",
         "Type": 500
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000136
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Schemi senza fine",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/29/f8964648ea185bc75961d177c9c71460_7887204031537010156_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/29/f8964648ea185bc75961d177c9c71460_7887204031537010156_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 301
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          10000089
-        ],
-        "UpPurpleList": [
-          10000137,
-          10000088,
-          10000045
-        ],
-        "Name": "Ode alle Mille Acque",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/ff20be4ebb5430c94bf1ffd55beb5ef7_6645782106078068452_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/ff20be4ebb5430c94bf1ffd55beb5ef7_6645782106078068452_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 400
-      }
-    ],
-    [
-      {
-        "UpOrangeList": [
-          14525,
-          11513
-        ],
-        "UpPurpleList": [
-          11427,
-          13427,
-          14434,
-          12405,
-          15405
-        ],
-        "Name": "Incarnazione divina",
-        "Version": "7.2",
-        "Order": 1,
-        "Banner": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/a89d14727a3a82d510aec05879795feb_5388948286581006442_transformed.png",
-        "Banner2": "https://cnb.cool/DGP-Studio/CurrentBannerWatcher/-/git/raw/main/upload/ann/2026/10/22/a89d14727a3a82d510aec05879795feb_5388948286581006442_transformed.png",
-        "From": "2026-11-04T06:00",
-        "To": "2026-11-24T17:59",
-        "Type": 302
       }
     ]
   ]
