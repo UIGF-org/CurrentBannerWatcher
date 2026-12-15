@@ -1,338 +1,230 @@
 {
-  "21980": {
+  "22037": {
     "UpOrangeList": [
-      10000126
+      10000149
     ],
     "UpPurpleList": [
-      10000127,
-      10000121,
-      10000027
+      10000148,
+      10000074,
+      10000043
     ],
     "UIGF_pool_type": 301,
-    "start_time": "2026/11/24 18:00",
-    "end_time": "2026/12/15 14:59",
-    "version_number": "7.2",
-    "order_number": 2,
+    "start_time": "2026/12/16 06:00",
+    "end_time": "2027/01/05 17:59",
+    "version_number": "7.3",
+    "order_number": 1,
     "zh-cn": {
-      "banner_name": "华黍由仪",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/13df3bef523ecca69e3c435d060ceaef_6770791872935227474_transformed.png"
+      "banner_name": "极夜初晓时",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/73caa5abd12fe6ad6e4b2670516c9132_7490225685927656705_transformed.jpg"
     },
     "en-us": {
-      "banner_name": "Harmonious Abundance",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e2c619b94dd87549d0d47868b71b60ef_6572500111887862760_transformed.png"
+      "banner_name": "Darkest Night Turns to Dawn",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg"
     },
     "zh-tw": {
-      "banner_name": "華黍由儀",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/752dd726ec69551251cc35212ca81f22_9088036735544087649_transformed.png"
+      "banner_name": "極夜初曉時",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/6a071abf861e706775a06d2bfecb2b41_8717497111641955844_transformed.jpg"
     },
     "ja": {
-      "banner_name": "豊穣の要",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21f94e44d0881d2de26ebcdcf128bc85_2780687745883790132_transformed.png"
+      "banner_name": "極夜の明ける時",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67b8121d39e6cdd2b167aa27bee77fa6_7995634446092695233_transformed.jpg"
     },
     "ko": {
-      "banner_name": "사직 의례",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21995c3a1bfd9b8db3fed2b9b95e9e66_2210200271569249249_transformed.png"
+      "banner_name": "극야의 첫 여명",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0c49723eb84db696fad9ad69c07778f9_8083138170109764084_transformed.jpg"
     },
     "es": {
-      "banner_name": "Abundancia armoniosa",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4e150ec13b7d72e953c3b8547847edde_1106345909340857521_transformed.png"
+      "banner_name": "Amanecer sobre la oscura noche",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/492bc23f15af8e186a57d0b9ae6a9766_7785175386009038323_transformed.jpg"
     },
     "fr": {
-      "banner_name": "Abondance harmonieuse",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/16ddaccc14c378d7aee59451b7fd9d00_404816269910260824_transformed.png"
+      "banner_name": "La nuit la plus sombre faisant place à l'aube",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/bf899f1f53a22d97cd78f7b7e6977532_6530233541296238404_transformed.jpg"
     },
     "ru": {
-      "banner_name": "Гармония изобилия",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b45cc03d7f6c9e2edd4b6ea58177f7fe_6810664533722529873_transformed.png"
+      "banner_name": "На смену ночи придёт рассвет",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2f2cde87703a1def0096c4365d81d318_2756869501062961526_transformed.jpg"
     },
     "th": {
-      "banner_name": "ธัญงามบวงพิธี",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/47189a7dbec23eb8d0a8b3af1273425f_2533854202513837842_transformed.png"
+      "banner_name": "แรกอรุณแห่งราตรีนิรันดร์",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0cde6542b8566e2b5ba333daf272e4b6_954680614706862934_transformed.jpg"
     },
     "vi": {
-      "banner_name": "Sung Túc Hài Hòa",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a93b26e80afbfd1155699504fe69d065_6392537083750121171_transformed.png"
+      "banner_name": "Bình Minh Sau Đêm Dài",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/149fb57ee569b1e1474d4c0e256443ba_105074300166412052_transformed.jpg"
     },
     "de": {
-      "banner_name": "Aurora des Überflusses",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/3082de6cc251412284aedf1345bd56e8_6060465851483738939_transformed.png"
+      "banner_name": "Morgen nach der dunkelsten Nacht",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/43ea3d7912b34d599368697d40e421be_786997472218579953_transformed.jpg"
     },
     "id": {
-      "banner_name": "Harmoni Kelimpahan",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/9c9fe9a19588f29fcd10cb789baecabf_2987668285342901439_transformed.png"
+      "banner_name": "Fajar Menyibak Malam Abadi",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/7b1832cc8f0ea610a16336b526566c88_1530873662118001038_transformed.jpg"
     },
     "pt": {
-      "banner_name": "Aurora da Abundância",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5a7fe844df8dd424e9c036f74936c2a4_5269212604627907960_transformed.png"
+      "banner_name": "Alvorecer na Noite Eterna",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/9433ece963124f00c850991a42ed6344_2153422357377404556_transformed.jpg"
     },
     "tr": {
-      "banner_name": "Bereketin Ahengi",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/8860e43d32933bdedadce52a385aba01_2320319106838657858_transformed.png"
+      "banner_name": "En Karanlık Gecenin Şafağı",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/d6b89601c52f3cb3ab9bebdd6953948a_3123311532038035513_transformed.jpg"
     },
     "it": {
-      "banner_name": "Abbondanza armoniosa",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5d091e1f38d53d869aaf4ef245065030_6547962761938832746_transformed.png"
+      "banner_name": "L'ora più buia che precede l'alba",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/5f300f1fd85c4f9427cf18eb94d993d5_6631457661748415083_transformed.jpg"
     }
   },
-  "21981": {
+  "22038": {
     "UpOrangeList": [
-      10000130
+      10000147
     ],
     "UpPurpleList": [
-      10000127,
-      10000121,
-      10000027
+      10000148,
+      10000074,
+      10000043
     ],
     "UIGF_pool_type": 400,
-    "start_time": "2026/11/24 18:00",
-    "end_time": "2026/12/15 14:59",
-    "version_number": "7.2",
-    "order_number": 2,
+    "start_time": "2026/12/16 06:00",
+    "end_time": "2027/01/05 17:59",
+    "version_number": "7.3",
+    "order_number": 1,
     "zh-cn": {
-      "banner_name": "呀吼吼博物志",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4256ccd39bdc05a45022d9c6d296b200_4719553220557750630_transformed.png"
+      "banner_name": "奉星执仪",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/fe0b65f44955ca025b6884595a9a2340_8667704666267201552_transformed.jpg"
     },
     "en-us": {
-      "banner_name": "Ya-hoho! Compendium",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/265a5b94d4bb4c579478a2af5074649c_574905966576030019_transformed.png"
+      "banner_name": "In the Pale Star's Service",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg"
     },
     "zh-tw": {
-      "banner_name": "呀吼吼博物誌",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e90ad1d68923502b009974002a6fc094_5169576128990999158_transformed.png"
+      "banner_name": "奉星執儀",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/7652a844cb8c7830a725ef85fed100b2_6839971081886755023_transformed.jpg"
     },
     "ja": {
-      "banner_name": "やっふー博物誌",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/fb2034b4c80de9b8cd6088de61afaef3_2668305636672214206_transformed.png"
+      "banner_name": "星に仕える者",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/00961079e288a4be89a160b6f24d1cfd_6950274119827598555_transformed.jpg"
     },
     "ko": {
-      "banner_name": "야호 박물지",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d9f2def9fda6beb8c0a0d8eecaa7c303_6974861869674236406_transformed.png"
+      "banner_name": "별을 섬기는 자",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3477cdf77cc3ec6e2ad8712178cb23e2_40747519415783619_transformed.jpg"
     },
     "es": {
-      "banner_name": "Yajuuu-pedia",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/7b388b7b7bf418a1799f6712da71e25e_2077072585545331848_transformed.png"
+      "banner_name": "Al servicio de la Estrella Albina",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/adde67303c570aefad8aefd229ecb785_8287722729443903084_transformed.jpg"
     },
     "fr": {
-      "banner_name": "Compendium Ya-hoho !",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/5a4000e1351a95ae139c7bcc71dcfd4f_998470610639228425_transformed.png"
+      "banner_name": "Au service de l'étoile pâle",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/eab2405ae16153d72e25076b6fbe1095_939658184735732741_transformed.jpg"
     },
     "ru": {
-      "banner_name": "Энциклопедия я-хо-хо!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/1f418e42a48003abd51042c2179063c5_9052076574105996616_transformed.png"
+      "banner_name": "Обряд во имя Бледной звезды",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/9bc6e7dabf40cbdf474ad3e4da28ab94_4412716322372087085_transformed.jpg"
     },
     "th": {
-      "banner_name": "สารานุกรมยะฮู้วว!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/2d94075d47cc9dae72ba2b24f442c34c_7838905442890069136_transformed.png"
+      "banner_name": "บวงพิธีใต้ดาราราย",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/a0dd98a76296fb56b383e2c78086d246_4921141252369068595_transformed.jpg"
     },
     "vi": {
-      "banner_name": "Cẩm Nang Ya-hoho!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d1b845b5d7464be2db4fb0d2d81e658e_6604684380523079272_transformed.png"
+      "banner_name": "Lễ Nghi Dâng Sao",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8e614600df055290f8356bfc39ecd61a_4872811624330493793_transformed.jpg"
     },
     "de": {
-      "banner_name": "Enzyklopädie Ja-hoho!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4f68eec54688bcb5b340fdf184e2c6e5_8503393197157608646_transformed.png"
+      "banner_name": "Riten, geschrieben im Sternenlicht",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/42aa3ec623b0529e2e3fbfdd75c08e86_1223995476574202222_transformed.jpg"
     },
     "id": {
-      "banner_name": "Kompendium Ya-hoho!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/4d92c7dd2176a51c8bc842c9ed39ceac_6491176104195969201_transformed.png"
+      "banner_name": "Upacara di Bawah Gemintang",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67528e4a9807c4f0589786022a9fdcb2_5982185518760878246_transformed.jpg"
     },
     "pt": {
-      "banner_name": "Compêndio Ya-hoho!",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e48a674a7590fb9df1d9ccf799080088_4682387730528551988_transformed.png"
+      "banner_name": "Rituais Escritos nas Estrelas",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2071448168c6cd57ac48a26ccf281636_4988595133148251993_transformed.jpg"
     },
     "tr": {
-      "banner_name": "Ya-hoho! Atlası",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/18/cc7f02bd6081e4bfb258b51b9d984976_289798285714260817_transformed.png"
+      "banner_name": "Soluk Yıldız'ın Hizmetinde",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0454835acc8adf33bfdcc6dcbab75eef_540485862074052095_transformed.jpg"
     },
     "it": {
-      "banner_name": "Ya-hoho-pedia",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/64b445f82b660e721d8872cbaaab1b61_1768668079268405511_transformed.png"
+      "banner_name": "Al servizio della Candida Stella",
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/716fdd8a89adf225ddab547136f2156b_2336329638748913625_transformed.jpg"
     }
   },
-  "21982": {
+  "22043": {
     "UpOrangeList": [
-      11519,
-      15516
+      15517,
+      12517
     ],
     "UpPurpleList": [
-      12427,
-      15427,
-      11403,
+      15437,
+      11405,
+      12405,
       13407,
-      14409
+      14403
     ],
     "UIGF_pool_type": 302,
-    "start_time": "2026/11/24 18:00",
-    "end_time": "2026/12/15 14:59",
-    "version_number": "7.2",
-    "order_number": 2,
+    "start_time": "2026/12/16 06:00",
+    "end_time": "2027/01/05 17:59",
+    "version_number": "7.3",
+    "order_number": 1,
     "zh-cn": {
       "banner_name": "神铸赋形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cb579498ba97876458fed0e048389b15_7578368260038034536_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/db46229af4f63e72a38e9404c2eb16f6_7949064397833704442_transformed.jpg"
     },
     "en-us": {
       "banner_name": "Epitome Invocation",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/15fb09b86109a9517beb9183e89e1906_4296343326285390127_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg"
     },
     "zh-tw": {
       "banner_name": "神鑄賦形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/199e6311ce8bcfb7f5a134aaca33a27a_7303152736604925773_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/9d6153b7c31723541117f3617b90dc25_2938949437881722538_transformed.jpg"
     },
     "ja": {
       "banner_name": "神鋳賦形",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b26f9db202d51fb57997024b94829eb8_3298253154170681200_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/f172714f3cd121272678bf081d6bca82_7524245429614594672_transformed.jpg"
     },
     "ko": {
       "banner_name": "신의 주조",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c393696f9b9bd63bacf13f64196d0239_8032238527439595217_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/44d7d4d95b7d00935a964af280637876_8100624563808865135_transformed.jpg"
     },
     "es": {
       "banner_name": "Encarnación divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/f642d5de71cd913ce79e6c5edbc353dd_8345731990972017319_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/30eff4fe17eb63fdb52c4de017107b32_1369538692758115145_transformed.jpg"
     },
     "fr": {
       "banner_name": "Incarnation divine",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/9a6a7ea21884d14b73e587747fb881e4_7217762650454434589_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/de6c0d71632be904293973bd1b9cbe27_4521216060599687724_transformed.jpg"
     },
     "ru": {
       "banner_name": "Воплощение божества",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/508aeaba66fd0391267d7d5962ec30ff_5466937846760724691_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/a2cd6cf02c324b891751a2f5d32e611a_4801071905766448742_transformed.jpg"
     },
     "th": {
       "banner_name": "สรรค์สร้างเซียน",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/13f04afe387c14dc23b64861db693777_7186157283360343889_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/e611c012e18e9464174cb61f4f2ce0c0_7547824805567264188_transformed.jpg"
     },
     "vi": {
       "banner_name": "Thân Hình Thần Đúc",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/14a7f6967242da2dae2541dfac35b67d_8964060943421057427_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/076de6bb31bf170b6cc119466f623a89_242021472982806498_transformed.jpg"
     },
     "de": {
       "banner_name": "Göttliches Werk",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/2160cedcdc30340c3c5a0bff8970905b_535458979843579731_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/2c0a2cff2ef92c51e2ecd1426ec7d84f_6753443841921390959_transformed.jpg"
     },
     "id": {
       "banner_name": "Epitome Invocation",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/6e582430d9ff926ef584702089f04219_7486733043842738366_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/0f76aec75eb8468be8c8b56876bea064_953178384710029147_transformed.jpg"
     },
     "pt": {
       "banner_name": "Encarnação Divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/36062236897a86d11cfaf8b28fdcdac4_6733998886285611275_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/9e17c433b34f1d01ea132fb13df433d7_5336807755150237114_transformed.jpg"
     },
     "tr": {
       "banner_name": "İlahi Çağrı",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/7805167dea76b5616c2f9ea71c585fff_1778037861230674949_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/2c772d379b17a7d53e1da353760ec50b_2445385363781717396_transformed.jpg"
     },
     "it": {
       "banner_name": "Incarnazione divina",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b62375939c4de8eb7f72f86d70403e24_4022033215898368271_transformed.png"
-    }
-  },
-  "21983": {
-    "UpOrangeList": [
-      10000111,
-      10000104,
-      10000103,
-      10000102,
-      10000101,
-      14519,
-      15514,
-      11516,
-      14516,
-      12513
-    ],
-    "UpPurpleList": [
-      10000113,
-      10000110,
-      10000105,
-      10000100,
-      15430,
-      14430,
-      13430,
-      12430,
-      11430,
-      15405,
-      15403,
-      15402,
-      15401,
-      14409,
-      14403,
-      14402,
-      14401,
-      13407,
-      13401,
-      12405,
-      12403,
-      12402,
-      12401,
-      11405,
-      11403,
-      11402,
-      11401
-    ],
-    "UIGF_pool_type": 500,
-    "start_time": "2026/11/24 18:00",
-    "end_time": "2026/12/15 14:59",
-    "version_number": "7.2",
-    "order_number": 2,
-    "zh-cn": {
-      "banner_name": "炎天铸名",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/f08a162284444945589b5c867c6291b9_7233332536788565064_transformed.png"
-    },
-    "en-us": {
-      "banner_name": "Names Forged Beneath Blazing Skies",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/cd78c33a1e5fc32fec8f2879ed0e582b_8764352741366149233_transformed.png"
-    },
-    "zh-tw": {
-      "banner_name": "炎天鑄名",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b83f72f2380ae44a12939e3aa82245ad_6617881103605543208_transformed.png"
-    },
-    "ja": {
-      "banner_name": "炎天に刻む名",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a8670c30ab6331544b9a0a79398af7f1_5974339945089928733_transformed.png"
-    },
-    "ko": {
-      "banner_name": "불꽃에 새긴 이름",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/744d40348c6762f673ef6814a4cd82b4_1989457526581456106_transformed.png"
-    },
-    "es": {
-      "banner_name": "Fuego forjanombres",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/0cf3b2d70ca89e11b0d0d0807b5513bb_5424035290874650882_transformed.png"
-    },
-    "fr": {
-      "banner_name": "Noms forgés sous des cieux ardents",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/78741038428ef4a8ebb7084233d44284_641895679643214018_transformed.png"
-    },
-    "ru": {
-      "banner_name": "Пламенная слава",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c665870da29afe5f7ecd8759f9f41f53_7408599219609520330_transformed.png"
-    },
-    "th": {
-      "banner_name": "หลอมนามใต้นภาเพลิง",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/18af0206308c43e6324315e5b4f5f401_7203635726897471259_transformed.png"
-    },
-    "vi": {
-      "banner_name": "Lửa Trời Đúc Tên",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/80d0aaaff06a22c0092aa076dee3ef8a_5928784594061479711_transformed.png"
-    },
-    "de": {
-      "banner_name": "Im flammenden Himmel geschmiedete Namen",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/a20a0fe2b1518f18cc9733eb6fa51f48_7467937965027295964_transformed.png"
-    },
-    "id": {
-      "banner_name": "Nama yang Ditempa Langit Membara",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/481f24b65795a133a47853232868e749_6791775152151272762_transformed.png"
-    },
-    "pt": {
-      "banner_name": "Nome Forjado nas Chamas",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/e44afc9f2a1eea37e32ceb43e7fada40_8709539682781174005_transformed.png"
-    },
-    "tr": {
-      "banner_name": "Alevli Göklerde Dövülen İsim",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/1ef595bcb5a21582655c5a660b6a8404_7831558047213302905_transformed.png"
-    },
-    "it": {
-      "banner_name": "Nomi forgiati sotto cieli infuocati",
-      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/b7d720a72e9bfef7d3ea48a11f80a12d_5286345171946990579_transformed.png"
+      "banner_image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/20c48630054ee4bf4ef19d415eea0ad4_6348321260936585674_transformed.jpg"
     }
   }
 }
